@@ -67,17 +67,6 @@ $('.vsl-play').addEventListener('click', () => {
   setTimeout(() => toast.remove(), 2600);
 });
 
-// Fee leak: 1% of a year of sales at the chosen monthly revenue
-const leakRev = $('[data-leak-rev]');
-const leakOut = $('[data-leak-out]');
-leakRev.addEventListener('change', () => {
-  leakOut.textContent = `$${(Number(leakRev.value) * 12 * 0.01).toLocaleString('en-US')}`;
-  leakOut.classList.remove('bump');
-  void leakOut.offsetWidth;
-  leakOut.classList.add('bump');
-  setTimeout(() => leakOut.classList.remove('bump'), 260);
-});
-
 // Sticky mobile CTA: shown once the hero CTA scrolls away, hidden while the form is on screen
 const mobileCta = $('[data-mobile-cta]');
 const visible = { hero: true, apply: false };

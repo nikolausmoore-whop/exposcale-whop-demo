@@ -94,18 +94,14 @@ p.eyebrow.center { display: flex; justify-content: center; }
 .hero-sub em { font-style: normal; color: #fff; font-weight: 600; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
-/* Fee leak line */
-.leak { margin-top: 26px; display: inline-flex; align-items: center; gap: 12px; max-width: 640px; padding: 12px 18px;
-  border-radius: 14px; border: 1px solid var(--line-o); background: rgba(250, 70, 22, 0.06); color: var(--muted2);
-  font-size: 15px; line-height: 1.5; text-align: left; }
-.leak b { color: #fff; font-weight: 800; font-variant-numeric: tabular-nums; display: inline-block; transition: transform .25s var(--ease); }
-.leak b.bump { transform: scale(1.12); color: var(--o-hi); }
-.leak-dot { flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--o); animation: blink 1.6s ease-in-out infinite; }
-@keyframes blink { 50% { opacity: .25; } }
-.leak-pick select { font: 700 15px/1 var(--sans); color: var(--o-hi); background: transparent; border: 0; cursor: pointer;
-  border-bottom: 1.5px dashed rgba(255, 138, 76, .6); padding: 0 2px 1px; -webkit-appearance: none; appearance: none; }
-.leak-pick select:focus { outline: none; border-bottom-style: solid; }
-.leak-pick select option { background: #16110f; color: #fff; }
+/* Growth pillars */
+.pillars { list-style: none; margin: 28px 0 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; max-width: 760px; }
+.pillars li { display: inline-flex; align-items: center; gap: 8px; padding: 9px 14px; border-radius: 999px;
+  border: 1px solid var(--line-o); background: rgba(250, 70, 22, 0.06); color: var(--soft); font-size: 14px; font-weight: 600; }
+.pillars svg { width: 16px; height: 16px; color: var(--o-hi); flex: none; }
+.soon { display: inline-block; vertical-align: middle; font: 700 10px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase;
+  color: #fff; background: var(--o); padding: 4px 7px; border-radius: 999px; }
+.ben h3 .soon { margin-left: 6px; position: relative; top: -2px; }
 
 /* Whop Verified Partner badge */
 .wvp { display: flex; width: fit-content; max-width: 100%; align-items: center; gap: 12px; padding: 7px 20px 7px 7px;
@@ -347,9 +343,8 @@ kbd { font: 600 11px/1 var(--mono); padding: 3px 6px; border-radius: 6px; border
   .vsl-play { box-shadow: 0 0 0 8px rgba(250, 70, 22, 0.16), 0 14px 36px -10px rgba(250, 70, 22, 0.8); animation: none; }
   .hero-ctas { margin-top: 30px; width: 100%; }
   .hero-ctas .btn { width: 100%; }
-  .leak { font-size: 14px; padding: 12px 14px; gap: 10px; align-items: flex-start; }
-  .leak-dot { margin-top: 7px; }
-  .leak-pick select { font-size: 14px; }
+  .pillars { gap: 8px; }
+  .pillars li { font-size: 13px; padding: 8px 12px; }
   .proof { grid-template-columns: 1fr 1fr; margin-top: 44px; }
   .proof div:nth-child(3) { border-left: 0; }
   .proof div:nth-child(n+3) { border-top: 1px solid var(--line); }
